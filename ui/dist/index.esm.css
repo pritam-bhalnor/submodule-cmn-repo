@@ -1,0 +1,45 @@
+/*
+ * Replace this with your own classes
+ *
+ * e.g.
+ * .container {
+ * }
+*/
+
+._container_10ijs_1 {
+  width: 250px;
+  background-color: #1a1a1a;
+  color: #fff;
+  height: 100vh;
+  padding: 20px;
+  box-shadow: 2px 0 5px rgba(0,0,0,0.1);
+  font-family: 'Inter', sans-serif;
+}
+
+._title_10ijs_11 {
+  margin-top: 0;
+  margin-bottom: 2rem;
+  font-size: 1.5rem;
+  color: #61dafb;
+}
+
+._nav_10ijs_18 {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+._navItem_10ijs_24 {
+  margin-bottom: 1rem;
+}
+
+._link_10ijs_28 {
+  color: #ccc;
+  text-decoration: none;
+  font-size: 1.1rem;
+  transition: color 0.2s ease-in-out;
+}
+
+._link_10ijs_28:hover {
+  color: #fff;
+}
