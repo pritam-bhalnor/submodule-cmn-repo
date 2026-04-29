@@ -1,0 +1,28 @@
+{
+  "name": "locale-next",
+  "version": "0.0.1",
+  "scripts": {
+    "dev": "rollup -c rollup.config.mjs --watch",
+    "build": "tsc -b tsconfig.lib.json && rollup -c rollup.config.mjs"
+  },
+  "type": "module",
+  "main": "./dist/esm/index.js",
+  "module": "./dist/esm/index.js",
+  "types": "./dist/src/index.d.ts",
+  "exports": {
+    "./package.json": "./package.json",
+    ".": {
+      "types": "./dist/src/index.d.ts",
+      "import": "./dist/esm/index.js",
+      "default": "./dist/esm/index.js"
+    }
+  },
+  "peerDependencies": {
+    "i18next": ">=23.0.0",
+    "i18next-resources-to-backend": ">=1.0.0",
+    "next": ">=13.0.0",
+    "react": ">=18.0.0",
+    "react-dom": ">=18.0.0",
+    "react-i18next": ">=14.0.0"
+  }
+}
